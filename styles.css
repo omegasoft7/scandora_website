@@ -1092,6 +1092,9 @@ img {
 .store-badges [data-platform="macos"] { order: 3; }
 html[data-store-platform="macos"] .store-badges [data-platform="macos"] { order: 2; }
 html[data-store-platform="macos"] .store-badges [data-platform="android"] { order: 3; }
+@media (max-width: 640px) {
+    html:not([data-store-platform="macos"]) .hero .store-badges [data-platform="macos"] { display: none; }
+}
 .store-qr { display: none; }
 @media (hover: hover) and (pointer: fine) {
     .store-qr {
