@@ -95,11 +95,11 @@
                 <!-- ================= ENGLISH ================= -->
                 <article class="legal-content" data-lang="en">
                     <div class="highlight-box">
-                        <p><strong>In short:</strong> Managed AI is <strong>Scandora's own prepaid credits</strong>. Your device calls the AI models directly, using a short-lived credential Scandora's server issues, and Scandora meters the usage — there is no third-party AI account for you to manage and no key to enter. It is the zero-setup default when you sign in.</p>
+                        <p><strong>In short:</strong> Managed AI is <strong>Scandora's own prepaid credits</strong>. Your device calls the AI models through Scandora's server, and Scandora meters the usage — there is no third-party AI account for you to manage and no key to enter. It is the zero-setup default when you sign in.</p>
                     </div>
 
                     <h2>What managed AI is</h2>
-                    <p>With managed AI you don't bring your own key. Instead, your device calls the AI models directly, using a short-lived credential Scandora's server issues, and Scandora meters what you use and bills it as prepaid <strong>credits</strong>. Access is tied to your Scandora sign-in, and your plan's entitlement, budget and cost caps are enforced on Scandora's server — not on the app.</p>
+                    <p>With managed AI you don't bring your own key. Instead, your device calls the AI models through Scandora's server, and Scandora meters what you use and bills it as prepaid <strong>credits</strong>. Access is tied to your Scandora sign-in, and your plan's entitlement, budget and cost caps are enforced on Scandora's server — not on the app.</p>
 
                     <h2>Where to find managed AI</h2>
                     <ol>
@@ -128,7 +128,7 @@
                     <p>Managed AI is <strong>hard-stop-then-prompt</strong>: when your balance reaches zero, AI actions pause and Scandora prompts you to top up. <strong>We never auto-charge you</strong> for overage.</p>
 
                     <h2>Where processing happens</h2>
-                    <p>For AI analysis, your device calls the model provider with a short-lived credential Scandora's server issues from our own EU infrastructure; document search and chat run on Scandora's server in the EU, which sends the text of your documents and your questions to the model provider. On the EU route (the default), when the Frankfurt regional service is used, managed AI generation runs on <strong>Vertex AI in europe-west3 (Frankfurt, Germany)</strong>, so managed AI is processed in Germany for that leg. Managed AI runs in that region because the app and Scandora's server send their managed AI requests there. AI models outside the EU are used only if you agree (asked once; you can withdraw any time in Settings → Privacy &amp; consents): such a request goes through Scandora's server in Germany to Anthropic and is processed in the USA. Full details, including our role as processor, are in the <a href="/avv">AVV / DPA</a> and the <a href="/privacy">Privacy Policy</a>.</p>
+                    <p>For AI analysis, your device calls the model provider through Scandora's server on our own EU infrastructure, which does not store your documents; document search and chat run on Scandora's server in the EU, which sends the text of your documents and your questions to the model provider. On the EU route (the default), when the Frankfurt regional service is used, managed AI generation runs on <strong>Vertex AI in europe-west3 (Frankfurt, Germany)</strong>, so managed AI is processed in Germany for that leg. Managed AI runs in that region because the app and Scandora's server send their managed AI requests there. AI models outside the EU are used only if you agree (asked once; you can withdraw any time in Settings → Privacy &amp; consents): such a request goes through Scandora's server in Germany to Anthropic and is processed in the USA. Full details, including our role as processor, are in the <a href="/avv">AVV / DPA</a> and the <a href="/privacy">Privacy Policy</a>.</p>
                     <p><strong>Abuse monitoring.</strong> Google may keep prompts sent through managed AI that its automated safety systems flag for up to 90 days, in the Google Cloud region used for managed AI (<code>europe-west3</code>), only for abuse monitoring; Google does not use them to train models. Full details are in the <a href="/privacy">Privacy Policy</a>.</p>
                 </article>
 
