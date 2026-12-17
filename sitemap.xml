@@ -129,6 +129,24 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://scandora.eu/cookbook/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scandora.eu/cookbook/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scandora.eu/cookbook/de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scandora.eu/cookbook/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scandora.eu/cookbook/de</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scandora.eu/cookbook/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scandora.eu/cookbook/de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scandora.eu/cookbook/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://scandora.eu/datev-steuerberater</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://scandora.eu/en/datev-steuerberater"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://scandora.eu/datev-steuerberater"/>
