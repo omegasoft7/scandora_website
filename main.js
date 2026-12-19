@@ -10,6 +10,8 @@
     const STORE_PLATFORMS = ['ios', 'android', 'macos'];
     const LANGUAGE_STORAGE_KEY = 'scandora-lang';
     const LANGUAGE_SEARCH_THRESHOLD = 8;
+    const PRICING_URL = 'https://userdata.scandora.eu/api/pricing';
+    const CREDIT_FIGURE = /(?:\d{1,3}(?:[.,\u00a0\u202f]\d{3})+|\d+)(?=(?:\s+[^\s\d]+){0,2}?\s+[^\s\d]*cr[e\u00e9]dit|$)/gi;
     const FOLDED_LETTERS = { 'ß': 'ss', 'æ': 'ae', 'œ': 'oe', 'ø': 'o', 'ł': 'l', 'đ': 'd', 'ð': 'd', 'þ': 'th', 'ı': 'i' };
 
     // Run once the DOM is ready
@@ -27,6 +29,7 @@
         initIntegrationInterest();
         initLanguageMenu();
         initLanguageBanner();
+        initLiveCredits();
         consoleBranding();
     }
 
@@ -687,6 +690,37 @@
         suggestedLanguageOrder: suggestedLanguageOrder,
         bannerLanguage: bannerLanguage
     };
+
+    function planCredits(pricing, code) {
+        const plan = pricing && pricing.planCodes ? pricing.planCodes[code] : null;
+        const credits = plan && plan.features && plan.features.processing
+            ? plan.features.processing.limitPerMonth
+            : null;
+        return Number.isInteger(credits) && credits > 0 ? credits : null;
+    }
+
+    function applyPlanCredits(items, pricing) {
+        items.forEach(item => {
+            const codes = item.getAttribute('data-plan-credits').split(/\s+/);
+            const scope = item.closest('[data-lang]');
+            const lang = scope ? scope.getAttribute('data-lang') : document.documentElement.lang;
+            let index = 0;
+            const text = item.textContent.replace(CREDIT_FIGURE, shown => {
+                const credits = planCredits(pricing, codes[index++]);
+                return credits === null || Number(shown.replace(/\D/g, '')) === credits ? shown : credits.toLocaleString(lang);
+            });
+            if (text !== item.textContent) item.textContent = text;
+        });
+    }
+
+    function initLiveCredits() {
+        const items = document.querySelectorAll('[data-plan-credits]');
+        if (!items.length || typeof fetch !== 'function') return;
+        fetch(PRICING_URL, { headers: { 'Accept': 'application/json' } })
+            .then(response => (response.ok ? response.json() : null))
+            .then(pricing => applyPlanCredits(items, pricing))
+            .catch(() => {});
+    }
 
     // ============================================
     // CONTACT FORM HANDLING
