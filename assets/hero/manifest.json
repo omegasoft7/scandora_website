@@ -1,26 +1,26 @@
 {
   "en": {
     "source": "store-assets/raw/iphone69/en-US/02_chat.png",
-    "sha256": "834c9bf9fc956678779c1415cfa1164520905d1b6e8bd7c0e5285fc356e8cd32"
+    "sha256": "384d6d1266861fa21616cd201562d4d3c1f842ff3195c130b8268d97b3c261c8"
   },
   "de": {
     "source": "store-assets/raw/iphone69/de-DE/02_chat.png",
-    "sha256": "8eccfe0652547907015e2372d97dd537343c2076d8298340849085a8ae1af701"
+    "sha256": "2262ad71e65e82a955c2aadd2950f86d4a8dfdd5474fe1fb4cb637b4303fb39e"
   },
   "es": {
     "source": "store-assets/raw/iphone69/es-ES/02_chat.png",
-    "sha256": "f5e171b587972361a152bdbcb0b4cc9694f904df2a6c3a686543f9091600a632"
+    "sha256": "f701e2d5a024851e8e706b53b1bfd2d28c39d7008e2ef081bba32425d173d190"
   },
   "it": {
     "source": "store-assets/raw/iphone69/it-IT/02_chat.png",
-    "sha256": "6a1d0eadcb287290506f32a1232b19ebce8b62ec65a4f4f2ed741a2f17ea6c28"
+    "sha256": "659f69e759342b521fd3d0f000d5bdb865cfac1f8c26518ceb761e57a0b7af83"
   },
   "nl": {
     "source": "store-assets/raw/iphone69/nl-NL/02_chat.png",
-    "sha256": "862c1e532672d1e4d454c799ea98573174cc2e1cccfab1d9bc1873f273634778"
+    "sha256": "42a5ac87e95113988b1668d8fc97e77ccfb057cb9ed1d09dade30ea9733ff681"
   },
   "pt-br": {
     "source": "store-assets/raw/iphone69/pt-BR/02_chat.png",
-    "sha256": "5127ab86969e52477dd41a366dda57703219e2f3c08c1932105297506db74ef1"
+    "sha256": "499c771fa970b95643895c84c84c4f207f5adfdbbef0c1fd2e07b16d5d01143f"
   }
 }
