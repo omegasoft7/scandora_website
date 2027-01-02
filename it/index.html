@@ -369,25 +369,6 @@
             </div>
         </section>
 
-        <!-- Time-Saved Calculator Section -->
-        <section id="calculator" class="calculator" aria-labelledby="calculator-title">
-            <div class="container">
-                <div class="section-header">
-                    <p class="section-badge" data-i18n="calc.badge">Tempo risparmiato</p>
-                    <h2 id="calculator-title" class="section-title" data-i18n="calc.title">Scopri quanto tempo risparmieresti</h2>
-                    <p class="section-description" data-i18n="calc.description">L’IA di Scandora estrae i dati da ogni documento, così non devi riscriverli. Sposta il cursore per stimare l’inserimento manuale dei dati che salteresti ogni mese.</p>
-                </div>
-                <div class="calc-card">
-                    <label for="calc-docs" class="calc-label" data-i18n="calc.docsLabel">Documenti scansionati a settimana</label>
-                    <input type="range" id="calc-docs" class="calc-range" min="1" max="150" step="1" value="25" aria-describedby="calc-docs-readout">
-                    <p id="calc-docs-readout" class="calc-docs-readout"><span id="calc-docs-value">25</span> <span data-i18n="calc.docsPerWeek">documenti/settimana</span></p>
-                    <p class="calc-result" aria-live="polite">~ <output id="calc-hours" for="calc-docs" class="calc-hours-value">5.4</output> <span data-i18n="calc.hoursUnit">ore/mese risparmiate</span></p>
-                    <p class="calc-assumption" data-i18n="calc.assumption">Si basa su circa 3 minuti di inserimento manuale dei dati risparmiati per documento.</p>
-                    <a href="#download" class="btn btn-primary btn-lg" role="button" data-i18n="calc.cta" data-download-location="landing">Inizia gratis</a>
-                </div>
-            </div>
-        </section>
-
         <!-- FAQ Section -->
         <section id="faq" class="faq" aria-labelledby="faq-title">
             <div class="container">
@@ -482,7 +463,7 @@
                         </div>
                         <ul class="pricing-features">
                             <li data-i18n="pricing.free.f1" data-plan-credits="FREE">Estrazione con IA gestita (10 crediti al mese)</li>
-                            <li data-i18n="pricing.free.f2">Scansioni illimitate, pagine illimitate</li>
+                            <li data-i18n="pricing.free.f2">1 profilo, scansioni e pagine illimitate</li>
                             <li data-i18n="pricing.free.f3" data-plan-credits="FREE">10 crediti IA al mese (1 credito = 1 risposta della chat con l’IA o fino a 15 pagine di analisi di documento; condivisi tra estrazione, indicizzazione e chat con l’IA)</li>
                             <li data-i18n="pricing.free.f4">Scansiona con la fotocamera o con uno scanner di rete (Wi-Fi, eSCL/AirScan), oppure importa file</li>
                             <li data-i18n="pricing.free.f5">Integrazioni cloud (Trello, Google Drive)</li>
@@ -500,13 +481,12 @@
                         </div>
                         <ul class="pricing-features">
                             <li data-i18n="pricing.starter.f1" data-plan-credits="STARTER">200 crediti IA al mese (1 credito = 1 risposta della chat con l’IA o fino a 15 pagine di analisi di documento; condivisi tra estrazione, indicizzazione e chat con l’IA)</li>
-                            <li data-i18n="pricing.starter.f2">Integrazioni cloud (Trello, Google Drive)</li>
+                            <li data-i18n="pricing.starter.f2">2 profili per documenti di lavoro e personali</li>
                             <li data-i18n="pricing.starter.f3">Assistenza via email (risposta entro 48 ore)</li>
                         </ul>
                         <a href="#download" class="btn btn-secondary btn-full" role="button" data-managed-ai-cta data-plan="starter" data-i18n="pricing.starter.cta" data-download-location="pricing">Ottieni Starter</a>
                     </article>
-                    <article class="pricing-card popular" role="listitem" aria-label="Most popular plan">
-                        <div class="popular-badge" data-i18n="pricing.popular" aria-label="Recommended">Più popolare</div>
+                    <article class="pricing-card" role="listitem" aria-label="Pro">
                         <div class="pricing-header">
                             <h3 data-i18n="pricing.pro.name">Pro</h3>
                             <p class="pricing-tagline" data-i18n="pricing.pro.tagline">Per i professionisti</p>

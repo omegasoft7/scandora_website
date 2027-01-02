@@ -68,6 +68,7 @@
     <link rel="preload" href="/assets/fonts/inter-700-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/fonts/inter.css">
     <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/belegcheck.css">
 
     <!-- Structured Data - WebPage -->
     <script type="application/ld+json">
@@ -215,6 +216,7 @@
                 <header class="legal-header">
                     <span class="legal-badge" data-i18n="invoiceData.badge">Guide</span>
                     <h1 id="page-title" class="legal-title"><span data-lang="en">Scan invoices and extract the data automatically</span><span data-lang="de" hidden>Rechnungen scannen und die Daten automatisch auslesen</span><span data-lang="es" hidden>Escanear facturas y extraer los datos automáticamente</span><span data-lang="pt-BR" hidden>Escaneie faturas e extraia os dados automaticamente</span><span data-lang="it" hidden>Scansiona le fatture ed estrai i dati in automatico</span><span data-lang="nl" hidden>Facturen scannen en de gegevens automatisch uitlezen</span></h1>
+                    <div id="store-download"></div>
                     <div class="store-cta" data-download-location="hero">
                         <div class="store-badges" role="group" aria-label="Download links">
                             <a href="https://apps.apple.com/app/scandora/id6756135936?ct=invoice-data-extraction&amp;mt=8" class="store-badge" data-platform="ios" aria-label="Download Scandora on the App Store for iPhone and iPad" rel="noopener" target="_blank"><img src="/assets/store-badges/en/app-store.svg" alt="Download on the App Store" data-i18n-alt="storeBadge.appStore" width="120" height="40"></a>
@@ -232,10 +234,11 @@
                 <!-- ================= GERMAN ================= -->
                 <article class="legal-content" data-lang="de" hidden>
                     <div class="highlight-box">
+                        <p>Sie arbeiten selbstständig im Montage- oder Reparaturservice? Fotografieren Sie eine Lieferantenrechnung oder importieren Sie das PDF. Fragen Sie nach dem Gesamtbetrag und prüfen Sie die Antwort auf der verlinkten Seite. Den Beleg können Sie in Ihrem Google Drive ablegen.</p>
                         <p><strong>Kurz gesagt:</strong> Sie scannen die Rechnung, die verwaltete KI liest sie und holt Lieferant, Betrag, IBAN, Fälligkeit und To-dos heraus — ohne Vorlage, ohne API-Schlüssel. Aus dem Beleg wird eine Trello-Karte oder ein abgelegtes Google-Drive-Dokument in Ihren eigenen Konten. Scandora läuft auf EU-Servern.</p>
                     </div>
 
-                    <p><a href="/#download" class="btn btn-primary">App herunterladen</a></p>
+                    <p><a href="#store-download" class="btn btn-primary">App herunterladen</a></p>
 
                     <h2>Welche App scannt Rechnungen und liest die Daten automatisch aus?</h2>
                     <p>Scandora. Sie scannen die Rechnung mit der Handykamera oder über einen Netzwerkscanner per eSCL/AirScan, und die verwaltete KI liest die Seite und holt Lieferant, Betrag, IBAN, Fälligkeit und To-dos heraus — keine Vorlage, die Sie vorher bauen müssten, und kein API-Schlüssel, den Sie besorgen oder eingeben müssten. Das Ergebnis kann eine Trello-Karte oder ein abgelegtes Google-Drive-Dokument in Ihren eigenen Konten werden. Scandora läuft auf iPhone, iPad, Mac und Android, und seine Server stehen in der EU.</p>
@@ -285,7 +288,7 @@
 
                     <div class="highlight-box">
                         <p><strong>Rechnungen nicht mehr abtippen?</strong> Testen Sie Scandora kostenlos mit verwalteter KI.</p>
-                        <p style="margin-top:16px;"><a href="/#download" class="btn btn-primary">App herunterladen</a></p>
+                        <p style="margin-top:16px;"><a href="#store-download" class="btn btn-primary">App herunterladen</a></p>
                     </div>
 
                     <h2>Häufige Fragen</h2>
@@ -702,6 +705,7 @@
     </footer>
 
     <script src="/translations.js" defer></script>
+    <script src="/belegcheck.js" defer></script>
     <script src="/main.js" defer></script>
 </body>
 </html>

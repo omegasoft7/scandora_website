@@ -631,25 +631,6 @@
             </div>
         </section>
 
-        <!-- Time-Saved Calculator Section -->
-        <section id="calculator" class="calculator" aria-labelledby="calculator-title">
-            <div class="container">
-                <div class="section-header">
-                    <p class="section-badge" data-i18n="calc.badge">Time Saved</p>
-                    <h2 id="calculator-title" class="section-title" data-i18n="calc.title">See how much time you'd save</h2>
-                    <p class="section-description" data-i18n="calc.description">Scandora's AI pulls the data off each document so you don't retype it. Move the slider to estimate the manual data entry you'd skip each month.</p>
-                </div>
-                <div class="calc-card">
-                    <label for="calc-docs" class="calc-label" data-i18n="calc.docsLabel">Documents scanned per week</label>
-                    <input type="range" id="calc-docs" class="calc-range" min="1" max="150" step="1" value="25" aria-describedby="calc-docs-readout">
-                    <p id="calc-docs-readout" class="calc-docs-readout"><span id="calc-docs-value">25</span> <span data-i18n="calc.docsPerWeek">documents/week</span></p>
-                    <p class="calc-result" aria-live="polite">~ <output id="calc-hours" for="calc-docs" class="calc-hours-value">5.4</output> <span data-i18n="calc.hoursUnit">hours/month saved</span></p>
-                    <p class="calc-assumption" data-i18n="calc.assumption">Based on about 3 minutes of manual data entry saved per document.</p>
-                    <a href="#download" class="btn btn-primary btn-lg" role="button" data-i18n="calc.cta" data-download-location="landing">Get Started Free</a>
-                </div>
-            </div>
-        </section>
-
         <!-- FAQ Section -->
         <section id="faq" class="faq" aria-labelledby="faq-title">
             <div class="container">
@@ -744,7 +725,7 @@
                         </div>
                         <ul class="pricing-features">
                             <li data-i18n="pricing.free.f1" data-plan-credits="FREE">Managed AI extraction (10 credits/month)</li>
-                            <li data-i18n="pricing.free.f2">Unlimited scans, unlimited pages</li>
+                            <li data-i18n="pricing.free.f2">1 profile, unlimited scans and pages</li>
                             <li data-i18n="pricing.free.f3" data-plan-credits="FREE">10 AI credits/month (1 credit = 1 AI chat answer or up to 15 pages of document analysis; shared: extraction, indexing &amp; AI chat)</li>
                             <li data-i18n="pricing.free.f4">Scan with your camera or a network scanner (Wi-Fi, eSCL/AirScan), or import files</li>
                             <li data-i18n="pricing.free.f5">Cloud integrations (Trello, Google Drive)</li>
@@ -762,13 +743,12 @@
                         </div>
                         <ul class="pricing-features">
                             <li data-i18n="pricing.starter.f1" data-plan-credits="STARTER">200 AI credits a month (1 credit = 1 AI chat answer or up to 15 pages of document analysis; shared: extraction, indexing &amp; AI chat)</li>
-                            <li data-i18n="pricing.starter.f2">Cloud integrations (Trello, Google Drive)</li>
+                            <li data-i18n="pricing.starter.f2">2 profiles for work and personal filing</li>
                             <li data-i18n="pricing.starter.f3">Email support (reply within 48 hours)</li>
                         </ul>
                         <a href="#download" class="btn btn-secondary btn-full" role="button" data-managed-ai-cta data-plan="starter" data-i18n="pricing.starter.cta" data-download-location="pricing">Get Starter</a>
                     </article>
-                    <article class="pricing-card popular" role="listitem" aria-label="Most popular plan">
-                        <div class="popular-badge" data-i18n="pricing.popular" aria-label="Recommended">Most Popular</div>
+                    <article class="pricing-card" role="listitem" aria-label="Pro">
                         <div class="pricing-header">
                             <h3 data-i18n="pricing.pro.name">Pro</h3>
                             <p class="pricing-tagline" data-i18n="pricing.pro.tagline">For professionals</p>

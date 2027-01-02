@@ -53,6 +53,7 @@
     <link rel="preload" href="/assets/fonts/inter-700-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/fonts/inter.css">
     <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/belegcheck.css">
 
     <script type="application/ld+json">
     {
@@ -142,8 +143,9 @@
 
                 <header class="legal-header">
                     <span class="legal-badge">Belege</span>
-                    <h1 id="page-title" class="legal-title">Belege scannen mit der App: Ihr Belegscanner mit EU-Servern</h1>
-                    <p class="legal-meta">Scandora ist Ihr Dokumenten-Gehirn: Scannen, hochladen oder teilen Sie jedes Dokument, finden Sie es und stellen Sie Fragen mit Quellenangaben. <a href="/de/" style="color:var(--primary);font-weight:600;">So funktioniert es</a></p>
+                    <h1 id="page-title" class="legal-title">Belege scannen und den Rechnungsbetrag prüfen</h1>
+                    <p class="legal-meta">Gerade von der Montage zurück? Scannen Sie den Materialbeleg oder importieren Sie die PDF-Rechnung. Fragen Sie Scandora nach dem Betrag und prüfen Sie die Antwort im Original.</p>
+                    <div id="store-download"></div>
                     <div class="store-cta" data-download-location="hero">
                         <div class="store-badges" role="group" aria-label="Download links">
                             <a href="https://apps.apple.com/app/scandora/id6756135936?ct=belege-scannen-app&amp;mt=8" class="store-badge" data-platform="ios" aria-label="Download Scandora on the App Store for iPhone and iPad" rel="noopener" target="_blank"><img src="/assets/store-badges/de/app-store.svg" alt="Laden im App Store" data-i18n-alt="storeBadge.appStore" width="120" height="40"></a>
@@ -163,7 +165,7 @@
                         <p><strong>Kurz gesagt:</strong> Scandora ist eine App zum Belege scannen für iPhone, iPad, Mac und Android. Sie erfassen Kassenbons, Quittungen und Rechnungen mit der Handykamera oder einem Netzwerkscanner, die verwaltete KI liest Händler, Betrag und Datum aus, und das PDF kann in Ihr eigenes Google Drive oder nach Trello gehen. Das Original bleibt auf Ihrem Gerät und im von Ihnen gewählten Speicher.</p>
                     </div>
 
-                    <p><a href="/de/#download" class="btn btn-primary">App herunterladen</a></p>
+                    <p><a href="#store-download" class="btn btn-primary">App herunterladen</a></p>
 
                     <h2>Was eine App zum Belege scannen leisten sollte</h2>
                     <p>Drei Dinge: den Beleg erfassen, bevor das Thermopapier verblasst, die Zahlen auslesen, damit Sie nichts abtippen, und ihn dort ablegen, wo Ihre Buchhaltung ohnehin liegt. Ein Belegscanner, der jeden Kassenbon nur in seiner eigenen App aufbewahrt, verlegt den Schuhkarton bloß aufs Handy.</p>
@@ -190,7 +192,7 @@
 
                     <div class="highlight-box">
                         <p><strong>Belege nicht mehr abtippen?</strong> Testen Sie Scandora kostenlos mit verwalteter KI.</p>
-                        <p style="margin-top:16px;"><a href="/de/#download" class="btn btn-primary">App herunterladen</a></p>
+                        <p style="margin-top:16px;"><a href="#store-download" class="btn btn-primary">App herunterladen</a></p>
                     </div>
                 </article>
 
@@ -253,6 +255,7 @@
         </div>
     </footer>
 
+    <script src="/belegcheck.js" defer></script>
     <script src="/main.js" defer></script>
 </body>
 </html>

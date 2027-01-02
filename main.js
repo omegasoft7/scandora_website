@@ -23,7 +23,6 @@
         initStatsCounter();
         initDemoClip();
         initFaqAccordion();
-        initCalculator();
         initContactForm();
         initAnalyticsTracking(); // Umami event tracking
         initIntegrationInterest();
@@ -266,37 +265,6 @@
     }
 
     // ============================================
-    // TIME-SAVED CALCULATOR
-    // ============================================
-
-    function calcTimeSaved() {
-        const slider = document.getElementById('calc-docs');
-        const hoursOut = document.getElementById('calc-hours');
-        const docsOut = document.getElementById('calc-docs-value');
-        if (!slider || !hoursOut) return;
-
-        const docsPerWeek = Number(slider.value);
-        const hoursPerMonth = docsPerWeek * 3 * 4.33 / 60;
-        const lang = document.documentElement.lang === 'de' ? 'de' : 'en';
-
-        hoursOut.textContent = hoursPerMonth.toLocaleString(lang, {
-            minimumFractionDigits: 1,
-            maximumFractionDigits: 1
-        });
-        if (docsOut) {
-            docsOut.textContent = docsPerWeek.toLocaleString(lang);
-        }
-    }
-
-    function initCalculator() {
-        const slider = document.getElementById('calc-docs');
-        if (!slider) return;
-
-        slider.addEventListener('input', calcTimeSaved);
-        calcTimeSaved();
-    }
-
-    // ============================================
     // ANALYTICS
     // ============================================
 
@@ -315,20 +283,33 @@
         return path.replace(/^\/+|\/+$/g, '').replace(/\//g, '-') || 'home';
     }
 
-    function attributedStoreUrl(href, page) {
+    // Forward only these fixed campaign labels. Never pass a visitor's query
+    // string, account, or search terms to a store.
+    function receiptCampaign(page) {
+        if (page !== 'belege-scannen-app' && page !== 'de-invoice-data-extraction') return '';
+        const params = new URL(window.location.href).searchParams;
+        if (params.get('utm_campaign') !== 'belegcheck-de') return '';
+        switch (params.get('utm_source')) {
+            case 'scanner': return 'belegcheck-de-scanner';
+            case 'instagram': return 'belegcheck-de-instagram';
+            default: return '';
+        }
+    }
+
+    function attributedStoreUrl(href, page, campaign) {
         const url = new URL(href);
         if (url.hostname === 'apps.apple.com') {
             if (APPLE_PROVIDER_TOKEN) {
                 url.searchParams.set('pt', APPLE_PROVIDER_TOKEN);
             }
-            if (!url.searchParams.has('ct')) {
-                url.searchParams.set('ct', page);
+            if (campaign || !url.searchParams.has('ct')) {
+                url.searchParams.set('ct', campaign || page);
             }
             if (!url.searchParams.has('mt')) {
                 url.searchParams.set('mt', '8');
             }
-        } else if (!url.searchParams.has('referrer')) {
-            url.searchParams.set('referrer', 'utm_source=scandora.eu&utm_medium=website&utm_campaign=' + page);
+        } else if (campaign || !url.searchParams.has('referrer')) {
+            url.searchParams.set('referrer', 'utm_source=scandora.eu&utm_medium=website&utm_campaign=' + (campaign || page));
         }
         return url.toString();
     }
@@ -363,12 +344,14 @@
                 const page = pageSlug();
                 const platform = storeLinkPlatform(this);
                 const location = storeLinkLocation(this);
-                this.href = attributedStoreUrl(this.href, page);
+                const campaign = receiptCampaign(page);
+                this.href = attributedStoreUrl(this.href, page, campaign);
                 trackEvent('download_click', {
                     platform: platform,
                     location: location,
                     page: page,
-                    language: pageLanguage()
+                    language: pageLanguage(),
+                    ...(campaign ? { campaign } : {})
                 });
             });
         });
