@@ -339,6 +339,16 @@
     }
 
     function initAnalyticsTracking() {
+        // The Instagram bio points to the homepage. Preserve only a fixed
+        // source when the browser supplies it. Other visits stay untagged.
+        const sample = document.querySelector('.hero-sample');
+        if (sample && document.referrer) {
+            const origin = new URL(document.referrer).origin;
+            if (['https://instagram.com', 'https://www.instagram.com', 'https://l.instagram.com', 'https://lm.instagram.com'].includes(origin)) {
+                sample.href = '/belege-scannen-app?utm_source=instagram&utm_medium=social&utm_campaign=belegcheck-de';
+            }
+        }
+
         document.querySelectorAll('a[href*="apps.apple.com"], a[href*="play.google.com"]').forEach(link => {
             link.addEventListener('click', function() {
                 const page = pageSlug();

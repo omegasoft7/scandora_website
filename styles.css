@@ -439,6 +439,16 @@ img {
     letter-spacing: -0.5px;
     margin-bottom: var(--space-lg);
 }
+.hero-sample {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-bottom: var(--space-sm);
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
 .hero-title span { display: block; text-wrap: balance; }
 .gradient-text {
     background: linear-gradient(135deg, var(--primary-light), var(--primary));
